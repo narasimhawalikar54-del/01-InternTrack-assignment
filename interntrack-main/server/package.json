@@ -1,0 +1,33 @@
+{
+  "name": "interntrack-server",
+  "version": "1.0.0",
+  "description": "Backend REST API for InternTrack - Job & Internship Application Tracker",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "seed": "node utils/seed.js",
+    "test": "jest --runInBand --forceExit"
+  },
+  "keywords": [
+    "mern",
+    "express",
+    "mongodb",
+    "mongoose",
+    "job-tracker"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "mongoose": "^8.9.5"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "mongodb-memory-server": "^10.1.4",
+    "nodemon": "^3.1.9",
+    "supertest": "^7.0.0"
+  }
+}
